@@ -27,7 +27,7 @@ The project focuses on providing a simple, responsive, and interactive experienc
 - Responsive layouts for different screen sizes.
 - Light and dark modes with saved user preferences.
 - Interactive elements and scrolling effects.
-- 
+  
 <img width="940" height="473" alt="image" src="https://github.com/user-attachments/assets/d89dc28c-50a7-4f23-ba34-16e26f1d46db" />
 
 <img width="940" height="473" alt="image" src="https://github.com/user-attachments/assets/216449a3-4adc-4bbe-acfc-7fbce120cca7" />
