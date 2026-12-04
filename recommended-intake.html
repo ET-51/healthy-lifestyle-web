@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Healthy Lifestyle - Calorie Recommendations</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="images/Icon.png">
+</head>
+<body>
+    <div class="container">
+      <header>
+        <div class="inline-logo">
+          <img src="images/Icon.png" alt="Logo" class="logo-icon">
+          <h1>Healthy Lifestyle</h1>
+        </div>
+      
+        <div class="header-divider"></div><br>
+      
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="dropdown">
+              <a href="#">Recipes</a>
+              <ul class="dropdown-content">
+                <li><a href="breakfast.html">Breakfast</a></li>
+                <li><a href="lunch.html">Lunch</a></li>
+                <li><a href="dinner.html">Dinner</a></li>
+              </ul>
+            </li>
+            <li><a href="calculator.html">Calorie Calculator</a></li>
+            <li><a href="portion-control.html">Portion Control</a></li>
+            <li><a href="recommended-intake.html">Calorie Recommendations</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </header>
+      <div class="dark-toggle-floating">
+        <span class="toggle-label">🌙</span>
+        <label class="switch">
+          <input type="checkbox" id="darkToggleSwitch">
+          <span class="slider round"></span>
+        </label>
+      </div>
+      <main class="fade-in">
+        <section class="recommendation-intro">
+          <h1>Calorie Recommendations</h1>
+          <p>
+            Based on the details you provided in the Calorie Calculator, here are your estimated daily calorie needs. These values help guide you whether your goal is maintenance, fat loss, or weight gain.
+          </p>
+        </section>
+      
+        <section id="result" class="calorie-output-box">
+          <!-- localStorage from file -->
+           
+        </section>
+       
+      
+        <section class="recommendation-note">
+          <p><em>Note: These numbers are estimates. For a personalized plan, consider consulting a registered nutritionist or dietitian.</em></p>
+          <p>If you haven't used the calculator yet, you can fill it out here: <a href="calculator.html">Go to Calorie Calculator</a>.</p>
+        </section>
+
+      
+        <section id="health-tips">
+          <h2>💡 Daily Health Tip</h2>
+          <p id="tip-output">Click the button below to get a random health tip.</p>
+          <button id="get-tip-btn">Get a Health Tip</button>
+        </section>
+      
+        
+      </main>
+      <button id="scrollToTopBtn" title="Go to top">
+        <span class="arrow-icon">↑</span>
+      </button>
+  <footer>
+    <p>&copy; 2025 Healthy Lifestyle</p>
+  </footer>
+  <script src="script.js"></script>
+</div>
+</body>
+</html>
