@@ -11,6 +11,11 @@ An academic **group web programming project** built with HTML, CSS, and JavaScri
 - Light/dark theme toggle with the choice saved locally.
 - Random health tips, responsive layouts, and navigation between pages.
 
+<img width="940" height="473" alt="image" src="https://github.com/user-attachments/assets/d89dc28c-50a7-4f23-ba34-16e26f1d46db" />
+
+<img width="940" height="473" alt="image" src="https://github.com/user-attachments/assets/216449a3-4adc-4bbe-acfc-7fbce120cca7" />
+
+
 ## Technologies
 
 HTML, CSS, vanilla JavaScript, and browser `localStorage`. No backend, server-side API, or database is implemented.
