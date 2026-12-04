@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Healthy Lifestyle - Home</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="images/Icon.png">
+</head>
+<body>
+    <div class="container">
+      <header>
+        <div class="inline-logo">
+          <img src="images/Icon.png" alt="Logo" class="logo-icon">
+          <h1>Healthy Lifestyle</h1>
+        </div>
+      
+        
+        <div class="header-divider"></div><br>
+      
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="dropdown">
+              <a href="#">Recipes</a>
+              <ul class="dropdown-content">
+                <li><a href="breakfast.html">Breakfast</a></li>
+                <li><a href="lunch.html">Lunch</a></li>
+                <li><a href="dinner.html">Dinner</a></li>
+              </ul>
+            </li>
+            <li><a href="calculator.html">Calorie Calculator</a></li>
+            <li><a href="portion-control.html">Portion Control</a></li>
+            <li><a href="recommended-intake.html">Calorie Recommendations</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          
+          </ul>
+        </nav>
+      </header>
+      <div class="dark-toggle-floating">
+        <span class="toggle-label">🌙</span>
+        <label class="switch">
+          <input type="checkbox" id="darkToggleSwitch">
+          <span class="slider round"></span>
+        </label>
+      </div>
+      
+      <main>
+
+        <section class="hero-section fade-in">
+          <h1>Welcome to Healthy Lifestyle 🌿</h1>
+          <p class="intro">
+            Healthy Lifestyle is your simple guide to eating smarter, living better, and feeling your best — without stress.
+            Discover nutritious recipes, learn about portion control, and find the calorie balance that fits your unique goals.
+          </p>
+        </section>
+      
+        <section class="features-overview fade-in">
+          <h2>What You’ll Find Here</h2>
+          <ul class="feature-list better-feature-list">
+            <li><i class="icon-check">✔</i> Healthy and easy-to-follow recipes for every meal</li>
+            <li><i class="icon-check">✔</i> A calorie calculator tailored to your lifestyle</li>
+            <li><i class="icon-check">✔</i> Portion control tips to avoid overeating</li>
+            <li><i class="icon-check">✔</i> A daily dose of simple, science-backed health tips</li>
+          </ul>
+        </section>
+        
+      
+        <section class="recipe-preview fade-in">
+          <h2>Featured Recipes</h2>
+          <div class="recipe-grid">
+            <div class="recipe-card">
+              <img src="images/yogurt-parfait.png" alt="Healthy Breakfast">
+              <h3>Healthy Breakfast</h3>
+              <a href="breakfast.html">View More</a>
+            </div>
+            <div class="recipe-card">
+              <img src="images/chicken-green-salad4.jpg" alt="Light Lunch">
+              <h3>Light Lunch</h3>
+              <a href="lunch.html">View More</a>
+            </div>
+            <div class="recipe-card">
+              <img src="images/crispy-salmon-recipe-500x500.jpg" alt="Balanced Dinner">
+              <h3>Balanced Dinner</h3>
+              <a href="dinner.html">View More</a>
+            </div>
+          </div>
+        </section>
+      
+        <section class="cta-section fade-in">
+          <h2>Personalize Your Nutrition</h2>
+          <p>Use our free calorie calculator to get your estimated daily calorie needs based on your activity and goals.</p>
+          <a class="button" href="calculator.html">Try the Calculator</a>
+        </section>
+      
+        <section class="tip-section fade-in">
+          <h2>Quick Tip for Smart Eating</h2>
+          <p>Start your meal with vegetables or protein first — it helps control hunger and stabilize energy levels.</p>
+        </section>
+      
+        <section id="health-tips">
+          <h2>💡 Daily Health Tip</h2>
+          <p id="tip-output">Click the button below to get a random health tip.</p>
+          <button id="get-tip-btn">Get a Health Tip</button>
+        </section>
+      
+        <button id="scrollToTopBtn" title="Go to top">
+          <span class="arrow-icon">↑</span>
+        </button>
+        
+      </main>
+  <footer>
+    <p>&copy; 2025 Healthy Lifestyle</p>
+  </footer>
+  <script src="script.js"></script>
+</div>
+</body>
+</html>
