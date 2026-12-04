@@ -1,5 +1,5 @@
 # Healthy Lifestyle Website
-
+🌐 **Live Website:** [View Healthy Lifestyle Website](https://et-51.github.io/healthy-lifestyle-web/)
 An academic **group web programming project** built with HTML, CSS, and JavaScript. The website provides healthy meal ideas, portion-control information, and a browser-based daily calorie estimator.
 
 ## Features
